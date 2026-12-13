@@ -17,7 +17,7 @@ int main(void){
     *q = 5;
     *r = *p + *q;
 
-    printf("%d, %d, %d\n", a, b, c);
+    printf("%d,%d,%d", a, b, c);
 
     return 0;
 }
